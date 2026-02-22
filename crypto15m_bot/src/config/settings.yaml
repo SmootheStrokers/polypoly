@@ -1,0 +1,28 @@
+mode:
+  paper_default: true
+  starting_balance_usd: 23404.52   # paper balance to work with
+strategy:
+  min_edge: 0.0001          # 0.01% - very aggressive
+  min_edge_near: 0.00002   # trade at 0.002% with smaller size
+  slippage_bps: 35          # very aggressive vs best ask
+  order_size_usd: 35       # larger paper size for power
+  rebalance_step_usd: 10
+  max_open_orders: 16       # more concurrent orders
+  min_seconds_before_close: 4    # trade until 4 sec before close
+  opportunistic_edge_multiplier: 0.2  # place when edge >= 0.2 * min_edge
+  min_sell_profit_bps: 0         # sell at any profit
+  min_edge_bid: 0.00005          # flood resting BIDs
+  near_edge_size_ratio: 0.8      # 80% size on near-edge (almost full)
+risk:
+  max_notional_per_market_usd: 750
+  max_total_notional_usd: 1500
+  max_orders_per_minute: 35
+  max_loss_pct: 0.15         # 15% drawdown kill switch
+  leg_timeout_seconds: 2    # if one leg fills and other doesn't, hedge/cancel policy triggers
+system:
+  ws_ping_seconds: 10
+  ws_reconnect_backoff_seconds: [1, 2, 5, 10, 20]
+  market_refresh_seconds: 30   # re-fetch market metadata for acceptingOrders
+recording:
+  enabled: true
+  dir: "./runs"

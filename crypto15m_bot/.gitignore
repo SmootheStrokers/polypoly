@@ -1,0 +1,22 @@
+# Environment and secrets
+.env
+coinbase_secret.pem
+*.pem
+
+# Run data (large ndjson/csv; exceeds GitHub 100MB limit)
+runs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

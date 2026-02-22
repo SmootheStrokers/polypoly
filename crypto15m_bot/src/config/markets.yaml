@@ -1,0 +1,10 @@
+allowed_series:
+  - btc-updown-15m
+  - eth-updown-15m
+  - sol-updown-15m
+  - xrp-updown-15m
+allowed_titles:
+  - "Bitcoin Up or Down - 15 min"
+  - "Ethereum Up or Down - 15 min"
+  - "Solana Up or Down - 15 min"
+  - "XRP Up or Down - 15 Minutes"
